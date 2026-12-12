@@ -1,0 +1,50 @@
+main h1.title {
+  margin: 0 0 1rem;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+
+.year {
+  margin-bottom: 1.25rem;
+}
+
+.year h2 {
+  margin: 0 0 .5rem;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.month {
+  display: grid;
+  grid-template-columns: 4rem 1fr;
+  margin-top: .5rem;
+}
+
+.month h3, .post {
+  margin: 0;
+  padding: .15rem 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.post {
+  display: grid;
+  grid-template-columns: 3.25rem 1fr;
+  align-items: baseline;
+  color: var(--ifm-font-color-base);
+}
+
+.post:hover {
+  color: var(--ifm-color-primary);
+}
+
+.post time {
+  color: var(--ifm-color-content-secondary);
+  font-size: var(--small);
+  font-variant-numeric: tabular-nums;
+}
+
+.legacy {
+  font-size: var(--small);
+}

@@ -1,0 +1,7 @@
+{
+  "theme.SearchPage.emptyResultsTitle": {"message": "站内搜索"},
+  "theme.SearchPage.documentsFound.plurals": {"message": "找到 {count} 条结果"},
+  "theme.SearchPage.noResultsText": {"message": "没有匹配的内容，试试其他关键词。"},
+  "theme.blog.tagTitle": {"message": "#{tagName} · {nPosts}"},
+  "theme.blog.post.plurals": {"message": "{count} 篇文章"}
+}
