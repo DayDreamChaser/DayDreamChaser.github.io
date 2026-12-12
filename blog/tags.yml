@@ -1,0 +1,33 @@
+numpy:
+  label: NumPy
+  permalink: /numpy
+deep-learning:
+  label: 深度学习
+  permalink: /deep-learning
+algebra:
+  label: 线性代数
+  permalink: /linear-algebra
+motion:
+  label: 运动规划
+  permalink: /motion-planning
+control:
+  label: 自动控制
+  permalink: /control
+geometry:
+  label: 计算几何
+  permalink: /geometry
+visualization:
+  label: 可视化
+  permalink: /visualization
+site:
+  label: 建站
+  permalink: /site
+docusaurus:
+  label: Docusaurus
+  permalink: /docusaurus
+linux:
+  label: Linux
+  permalink: /linux
+rocketmq:
+  label: RocketMQ
+  permalink: /rocketmq

@@ -1,0 +1,36 @@
+---
+title: 二维旋转矩阵可视化
+slug: rotation
+domains: [mathematics, physical]
+kind: demo
+tags: [algebra, geometry, visualization]
+description: 拖动角度，观察单位向量的坐标变化，看看旋转矩阵的两列分别指向哪里。
+---
+
+import Rotation from '@site/src/components/Rotation';
+
+拖动滑块，实线表示旋转后的第一个基向量，虚线表示第二个。圆心是原点，初始坐标轴用灰色细线标出。
+
+<!-- truncate -->
+
+<Rotation />
+
+## 矩阵的两列
+
+在平面直角坐标系中，绕原点逆时针旋转 $\theta$ 的矩阵为
+
+$$
+R(\theta)=
+\begin{bmatrix}
+\cos\theta & -\sin\theta\\
+\sin\theta & \cos\theta
+\end{bmatrix}.
+$$
+
+把 $(1,0)^\top$ 和 $(0,1)^\top$ 分别左乘这个矩阵，就得到它的第一列和第二列。试着把角度调到 $90^\circ$，此时第一个向量指向上方，第二个向量指向左方。
+
+## 旋转保留了什么
+
+两个列向量的长度都为 $1$，内积为 $0$。这意味着 $R^\top R=I$，因此任意向量经旋转后长度不变，两个向量的夹角也保持不变。图中坐标仅显示两位小数。
+
+相关专题包括[线性代数与几何](/knowledge/mathematics/linear-algebra/)和[运动规划与自动控制](/knowledge/physical/planning-control/)。
